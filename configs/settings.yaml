@@ -1,0 +1,33 @@
+# Global crawler settings
+
+# Rate limiting (seconds between requests)
+rate_limit: 2.0
+
+# Retry configuration
+max_retries: 3
+retry_backoff_base: 2  # Exponential backoff: 2^attempt seconds
+
+# Timeouts (seconds)
+page_load_timeout: 30
+implicit_wait: 10
+element_wait_timeout: 10
+
+# Browser settings
+headless: true
+detach: false
+
+# User agent
+user_agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+# Output settings
+output_dir: "data/raw"
+combined_output_dir: "data/combined"
+log_dir: "data/logs"
+
+# Logging
+log_level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+log_format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+# Respect robots.txt
+check_robots_txt: true
+

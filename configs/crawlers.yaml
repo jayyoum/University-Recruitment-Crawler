@@ -1,0 +1,29 @@
+# University crawler configurations
+# Each entry defines a university-specific crawler
+
+universities:
+  seoul_city:
+    name: "서울시립대학교"
+    english_name: "Seoul City University"
+    region: "서울"
+    base_url: "https://www.uos.ac.kr/korNotice/list.do?list_id=FA34&menuid=2000005009004000000&epTicket=LOG"
+    selectors:
+      link: "#contents > ul > li > div > div > div.ti > a"
+      date: "#contents > ul > li > div > div > div.da > span:nth-child(2)"
+      title: "#contents > ul > li > div > div > div.ti > a"
+    enabled: true
+  
+  kangwon_gangneung:
+    name: "국립강릉원주대학교"
+    english_name: "Kangwon National University Gangneung-Wonju"
+    region: "강원도"
+    base_url: "https://www.gwnu.ac.kr/kr/7924/subview.do"
+    selectors:
+      link: "#menu7924_obj173 > div._fnctWrap._articleTable > form:nth-child(2) > table > tbody > tr > td._artclTdTitle > a"
+      date: "#menu7924_obj173 > div._fnctWrap._articleTable > form:nth-child(2) > table > tbody > tr > td._artclTdRdate"
+      title: "#menu7924_obj173 > div._fnctWrap._articleTable > form:nth-child(2) > table > tbody > tr > td._artclTdTitle > a"
+    enabled: true
+
+# Note: Add more university configurations here following the same pattern
+# Each university can have custom selectors, URLs, and settings
+

@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data files (outputs, logs)
+data/
+*.json
+*.xlsx
+*.csv
+
+# Logs
+*.log
+logs/
+
+# Selenium
+*.crx
+chromedriver
+geckodriver
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Archive (old code)
+archive/
+
+# Old code structure (to be archived)
+1_채용공고크롤링/
+combine.py
+scheduler.py
+university_recruitment.xlsx
+
+# Config files with sensitive data (if any)
+configs/secrets.yaml
+*.key
+*.pem
+
+# Temporary files
+temp_script.py
+*.tmp
+
